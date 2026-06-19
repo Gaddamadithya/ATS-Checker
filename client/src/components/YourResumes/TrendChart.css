@@ -1,0 +1,99 @@
+.trend-chart-container {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 36px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.trend-chart-container h4 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: #f0f4ff;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.trend-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.grid-line {
+  stroke: rgba(255, 255, 255, 0.04);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+
+.axis-line {
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 1.5;
+}
+
+.axis-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  fill: #5d6c8b;
+}
+
+.axis-y-text {
+  text-anchor: end;
+}
+
+.trend-line {
+  filter: drop-shadow(0 2px 8px rgba(0, 163, 255, 0.3));
+}
+
+.chart-dot-glow {
+  opacity: 0.15;
+  transition: r 0.2s, opacity 0.2s;
+}
+
+.chart-dot-group:hover .chart-dot-glow {
+  r: 12;
+  opacity: 0.4;
+}
+
+.chart-dot {
+  transition: r 0.2s;
+}
+
+.chart-dot-group:hover .chart-dot {
+  r: 5.5;
+}
+
+.dot-value-text {
+  font-family: 'Sora', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  fill: #ffffff;
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+}
+
+.chart-dot-group:hover .dot-value-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.trend-chart-empty {
+  text-align: center;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px dashed rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  color: #5d6c8b;
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+}

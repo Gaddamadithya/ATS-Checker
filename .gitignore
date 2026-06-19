@@ -1,0 +1,32 @@
+# Dependencies
+**/node_modules/
+
+# Environment configurations
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# Production builds
+**/dist/
+**/build/
+**/out/
+
+# Editor/System Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
+
+# Debug logs
+**/logs/
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
